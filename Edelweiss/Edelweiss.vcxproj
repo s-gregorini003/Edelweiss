@@ -16,6 +16,10 @@
     <ClInclude Include="src\Edelweiss\Application.h" />
     <ClInclude Include="src\Edelweiss\Core.h" />
     <ClInclude Include="src\Edelweiss\EntryPoint.h" />
+    <ClInclude Include="src\Edelweiss\Events\Event.h" />
+    <ClInclude Include="src\Edelweiss\Events\ApplicationEvent.h" />
+    <ClInclude Include="src\Edelweiss\Events\KeyEvent.h" />
+    <ClInclude Include="src\Edelweiss\Events\MouseEvent.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\Edelweiss\Log.cpp" />
